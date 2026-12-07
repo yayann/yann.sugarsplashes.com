@@ -28,7 +28,7 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 - Re-architected the platform (V2 to V3) from a Node.js/Python monolith to a Laravel microservices architecture across multiple production environments
 - Shipped core product end-to-end: automated multi-exchange (Binance + Kraken) index-rebalancing engine, zero-downtime Binance-to-Kraken migration, Earn/yield, and prepaid-wallet fee settlement
 - Built a Claude-based AI support agent (RAG + secure tool integration) that resolves ~31% of tickets end-to-end with zero human touch, letting the support team absorb a 4x volume surge without added headcount
-- Designed ~75 automation workflows and established continuous delivery (CI/CD, feature flags, event sourcing), shipping 200+ production merges per month with a three-person team
+- Designed ~75 automation workflows and established continuous delivery (CI/CD, feature flags, event sourcing), shipping 200+ production merges per month with a team of three developers
 - Built a strategy backtesting simulator over historical market data — configurable indices, entry/exit rules and capital management, surfacing Sharpe, drawdown and trade-level analytics, with an AI natural-language strategy mode
 - Built the data platform and reporting pipelines powering operational and revenue dashboards for company leadership
 - Owned technical remediation of an external penetration test and CIS/ANSSI configuration audit; co-authored ICT operational-resilience governance under the EU DORA regulation as interim ICT security lead
@@ -89,7 +89,7 @@ Information and Communication Sciences and Technologies
 
 | Domain | Technologies |
 |--------|-------------|
-| **Development** | PHP: Laravel & ecosystem (Horizon, Nova, Passport, Scout) · Python (FastAPI) · JavaScript: Vue.js, Inertia, Node.js, jQuery, Adobe ExtendScript · TailwindCSS, Bootstrap · REST/gRPC APIs, SPAs, background jobs · SQS, Beanstalk |
+| **Development** | PHP: Laravel & ecosystem (Horizon, Nova, Passport, Scout) · Testing: PHPUnit, Pest · Python (FastAPI) · JavaScript: Vue.js, Inertia, Node.js, jQuery, Adobe ExtendScript · TailwindCSS, Bootstrap · REST/gRPC APIs, SPAs, background jobs · SQS, Beanstalk |
 | **AI & Automation** | Claude / Anthropic API · RAG, vector search (PGVector) · Model Context Protocol (MCP) tools · n8n workflow automation · Agent evaluation, confidence scoring, human-in-the-loop |
 | **Data** | MySQL, MongoDB, PostgreSQL, SQL Server, BigQuery, Redis |
 | **Data Science** | Python (Pandas, NumPy, Scikit-Learn, TensorFlow) · Machine Learning fundamentals · Data processing and analysis |
