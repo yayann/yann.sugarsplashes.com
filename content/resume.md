@@ -30,7 +30,7 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 - Built a Claude-based AI support agent (RAG + secure tool integration) that resolves ~31% of tickets end-to-end with zero human touch, letting the support team absorb a 4x volume surge without added headcount
 - Architected FlowOS, a multi-agent AI operations layer (OpenClaw agents, MCP tool gateway with scoped access) automating finance, compliance and support workflows
 - Established AI-assisted delivery (Claude Code, CI/CD, feature flags) and ~75 automation workflows, shipping 200+ production merges per month with three developers
-- Sole owner of infrastructure: ~20-server multi-provider fleet (Laravel Forge) plus Laravel Cloud, multi-region API with automated failover (Cloudflare, MySQL read replicas), Tailscale zero-trust network, and an operations console with automated incident alerting
+- Own infrastructure end-to-end: ~20-server multi-provider fleet (Laravel Forge) plus Laravel Cloud, multi-region API with automated failover (Cloudflare, MySQL read replicas), Tailscale zero-trust network, and an operations console with automated incident alerting
 - Led penetration-test and CIS/ANSSI audit remediation, co-authored EU DORA ICT governance, and automated SAST, SCA, secrets, container and IaC scanning on every pull request
 - Built a strategy backtesting simulator over historical market data: configurable indices, entry/exit rules and capital management, Sharpe, drawdown and trade-level analytics, and an AI natural-language strategy mode
 
