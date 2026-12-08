@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-description: "Resume of Yann Labour, CTO and full-stack engineer: CapStellar, Diadeis/SGSco, Laravel, applied AI, DevOps, and 18 years building and running software."
+description: "Resume of Yann Labour, CTO and full-stack engineer: Flow Corporation (CapStellar, Team-ETF), Diadeis/SGSco, Laravel, applied AI, DevOps, and 18 years building and running software."
 layout: "single"
 showToc: true
 tocOpen: true
@@ -16,28 +16,25 @@ editPost:
 
 ## Summary
 
-CTO and full-stack engineer with 18 years across web platforms, DevOps, and system architecture. At CapStellar (a crypto/VASP) I lead a small engineering team and own architecture, infrastructure, security, and applied AI. I re-platformed a Node/Python monolith to Laravel microservices, shipped multi-exchange (Binance/Kraken) crypto products, and built an AI support agent that resolves about 1 in 3 tickets end-to-end. Specialist in Laravel, automation, and AI-driven operating leverage. Based in Mauritius (UTC+4, full EMEA overlap), working remotely; open to relocation (Europe / UAE).
+CTO and full-stack engineer with 18 years across web platforms, DevOps, and system architecture. At Flow Corporation (a crypto/VASP) I lead a small engineering team and own architecture, infrastructure, security, and applied AI. I re-platformed a Node/Python monolith to Laravel microservices, shipped multi-exchange crypto products, and built an AI support agent that resolves about 1 in 3 tickets end-to-end. Specialist in Laravel, automation, and AI-driven operating leverage. Based in Mauritius (UTC+4, full EMEA overlap), working remotely; open to relocation (Europe / UAE).
 
 ## Experience
 
-### Chief Technology Officer (CTO) — CapStellar, Flow Corporation
+### Chief Technology Officer (CTO), also interim CISO — Flow Corporation (CapStellar, Team-ETF)
 *July 2025 – Present · Remote / Mauritius*
 
 Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 
-- Re-architected the platform (V2 to V3) from a Node.js/Python monolith to a Laravel microservices architecture across multiple production environments
-- Shipped core product end-to-end: automated multi-exchange (Binance + Kraken) index-rebalancing engine, zero-downtime Binance-to-Kraken migration, Earn/yield, and prepaid-wallet fee settlement
+- Re-architected the platform (V2 to V3) from a Node.js/Python monolith to a Laravel microservices architecture with event sourcing across multiple production environments
+- Shipped core product: automated multi-exchange rebalancing engine, zero-downtime, regulation-driven migration to an EU-compliant exchange (Kraken), Earn/yield, and prepaid-wallet fee settlement
 - Built a Claude-based AI support agent (RAG + secure tool integration) that resolves ~31% of tickets end-to-end with zero human touch, letting the support team absorb a 4x volume surge without added headcount
-- Designed ~75 automation workflows and established continuous delivery (CI/CD, feature flags, event sourcing), shipping 200+ production merges per month with a team of three developers
-- Built a strategy backtesting simulator over historical market data — configurable indices, entry/exit rules and capital management, surfacing Sharpe, drawdown and trade-level analytics, with an AI natural-language strategy mode
-- Built the data platform and reporting pipelines powering operational and revenue dashboards for company leadership
-- Owned technical remediation of an external penetration test and CIS/ANSSI configuration audit; co-authored ICT operational-resilience governance under the EU DORA regulation as interim ICT security lead
-- Embedded automated security scanning in the delivery pipeline: SAST, dependency (SCA), secrets, container-image and infrastructure-as-code checks on every pull request
-- Integrated ComplyAdvantage for KYC and identity-document verification in client onboarding
-- Sole owner of infrastructure: a ~20-server multi-provider fleet (DigitalOcean, Hetzner, IONOS) managed via Laravel Forge plus serverless workloads on Laravel Cloud, a multi-region API with automated failover (Cloudflare Load Balancer, warm standby, MySQL read-replica routing), and a Tailscale zero-trust network
-- Built a single-pane-of-glass operations console monitoring the entire estate — server vitals, health checks, deploys, CI, uptime and security findings — with automated incident detection and Slack alerting
+- Architected FlowOS, a multi-agent AI operations layer (OpenClaw agents, MCP tool gateway with scoped access) automating finance, compliance and support workflows
+- Established AI-assisted delivery (Claude Code, CI/CD, feature flags) and ~75 automation workflows, shipping 200+ production merges per month with three developers
+- Sole owner of infrastructure: ~20-server multi-provider fleet (Laravel Forge) plus Laravel Cloud, multi-region API with automated failover (Cloudflare, MySQL read replicas), Tailscale zero-trust network, and an operations console with automated incident alerting
+- Led penetration-test and CIS/ANSSI audit remediation, co-authored EU DORA ICT governance, and automated SAST, SCA, secrets, container and IaC scanning on every pull request
+- Built a strategy backtesting simulator over historical market data: configurable indices, entry/exit rules and capital management, Sharpe, drawdown and trade-level analytics, and an AI natural-language strategy mode
 
-**Tech:** Laravel, API Platform, Python, Node.js, Vue, Inertia, React (platform stack), Claude/LLM, RAG, MCP, n8n, PostgreSQL, MongoDB, BigQuery, Redis, Laravel Forge, Laravel Cloud, Docker, CI/CD, Cloudflare (LB/WAF/Tunnels), Tailscale, gRPC, Aikido (SAST/SCA/secrets/container/IaC), ComplyAdvantage
+**Tech:** Laravel, API Platform, Python, Node.js, Vue, Inertia, React, Filament/Livewire, Claude/LLM, RAG, MCP, n8n, MySQL, PostgreSQL, MongoDB, BigQuery, Redis, Laravel Forge, Laravel Cloud, Docker, CI/CD, Cloudflare (LB/WAF/Tunnels), Tailscale, gRPC, Nightwatch, Metabase, Aikido (SAST/SCA/secrets/container/IaC), ComplyAdvantage (KYC)
 
 ### Software Engineering Manager — Diadeis / SGSco
 *May 2024 – June 2025 · Remote · Software Engineering team / Global*
