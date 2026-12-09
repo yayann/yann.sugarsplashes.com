@@ -28,13 +28,14 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 - Re-architected the platform (V2 to V3) from a Node.js/Python monolith to a Laravel microservices architecture with event sourcing across multiple production environments
 - Shipped core product: automated multi-exchange rebalancing engine, zero-downtime, regulation-driven migration to an EU-compliant exchange (Kraken), Earn/yield, and prepaid-wallet fee settlement
 - Built a Claude-based AI support agent (RAG + secure tool integration) that resolves ~31% of tickets end-to-end with zero human touch, letting the support team absorb a 4x volume surge without added headcount
-- Architected FlowOS, a multi-agent AI operations layer (OpenClaw agents, MCP tool gateway with scoped access) automating finance, compliance and support workflows
+- Designed and run FlowOS, five AI agents (OpenClaw) running internal finance, compliance and support operations under 103 procedures; no access to secrets, read-only on finance, a human on destructive actions
+- FlowOS agents build the internal back-office (Laravel) from GitHub issues: 2,300+ merged PRs in two months, 166 MCP tools behind a scoped gateway, every change reviewed by Codex
 - Established AI-assisted delivery (Claude Code, CI/CD, feature flags) and ~75 automation workflows, shipping 200+ production merges per month with three developers
 - Own infrastructure end-to-end: ~20-server multi-provider fleet (Laravel Forge) plus Laravel Cloud, multi-region API with automated failover (Cloudflare, MySQL read replicas), Tailscale zero-trust network, and an operations console with automated incident alerting
 - Led penetration-test and CIS/ANSSI audit remediation, co-authored EU DORA ICT governance, and automated SAST, SCA, secrets, container and IaC scanning on every pull request
 - Built a strategy backtesting simulator over historical market data: configurable indices, entry/exit rules and capital management, Sharpe, drawdown and trade-level analytics, and an AI natural-language strategy mode
 
-**Tech:** Laravel, API Platform, Python, Node.js, Vue, Inertia, React, Filament/Livewire, Claude/LLM, RAG, MCP, n8n, MySQL, PostgreSQL, MongoDB, BigQuery, Redis, Laravel Forge, Laravel Cloud, Docker, CI/CD, Cloudflare (LB/WAF/Tunnels), Tailscale, gRPC, Nightwatch, Metabase, Aikido (SAST/SCA/secrets/container/IaC), ComplyAdvantage (KYC)
+**Tech:** Laravel, API Platform, Python, Node.js, Vue, Inertia, React, Filament/Livewire, Claude/LLM, RAG, MCP, OpenClaw, n8n, MySQL, PostgreSQL, MongoDB, BigQuery, Redis, Laravel Forge, Laravel Cloud, Docker, CI/CD, Cloudflare (LB/WAF/Tunnels), Tailscale, gRPC, Nightwatch, Metabase, Aikido (SAST/SCA/secrets/container/IaC), ComplyAdvantage (KYC)
 
 ### Software Engineering Manager — Diadeis / SGSco
 *May 2024 – June 2025 · Remote · Software Engineering team / Global*
@@ -45,8 +46,9 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 - Built Adobe Illustrator/InDesign extension for automated solutions and content injection
 - Implemented critical automated quality check systems at group level
 - Added vulnerability scanning to the Azure deployment path: infrastructure-as-code analysis and container-image checks before release
+- Ran production releases through ServiceNow change management (CMDB, change board, rollback plans)
 
-**Tech:** Laravel, Node.js, Vue.js, Inertia.js, .NET Core, JS/Adobe ExtendScript, Azure SQL, MariaDB, Redis, Postgres, MongoDB, Terraform, Azure DevOps, GitHub Actions, Azure App Service, Container Apps, Docker
+**Tech:** Laravel, Node.js, Vue.js, Inertia.js, .NET Core, JS/Adobe ExtendScript, Azure SQL, MariaDB, Redis, Postgres, MongoDB, Terraform, Azure DevOps, GitHub Actions, Azure App Service, Container Apps, Docker, ServiceNow
 
 ### Development Team Lead — Diadeis / SGSco
 *May 2021 – April 2024 · Remote · Data Science team / North America*
