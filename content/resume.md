@@ -30,10 +30,11 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 - Built a Claude-based AI support agent (RAG + secure tool integration) that resolves ~31% of tickets end-to-end with zero human touch, letting the support team absorb a 4x volume surge without added headcount
 - Designed and run FlowOS, five AI agents (OpenClaw) running internal finance, compliance and support operations under 103 procedures; no access to secrets, read-only on finance, a human on destructive actions
 - FlowOS agents build the internal back-office (Laravel) from GitHub issues: 2,300+ merged PRs in two months, 166 MCP tools behind a scoped gateway, every change reviewed by Codex
-- Established AI-assisted delivery (Claude Code, CI/CD, feature flags) and ~75 automation workflows, shipping 200+ production merges per month with three developers
+- Established AI-assisted delivery (Claude Code, CI/CD, feature flags) and ~75 automation workflows: 200+ production merges a month with three developers
 - Own infrastructure end-to-end: ~20-server multi-provider fleet (Laravel Forge) plus Laravel Cloud, multi-region API with automated failover (Cloudflare, MySQL read replicas), Tailscale zero-trust network, and an operations console with automated incident alerting
-- Led penetration-test and CIS/ANSSI audit remediation, co-authored EU DORA ICT governance, and automated SAST, SCA, secrets, container and IaC scanning on every pull request
-- Built a strategy backtesting simulator over historical market data: configurable indices, entry/exit rules and capital management, Sharpe, drawdown and trade-level analytics, and an AI natural-language strategy mode
+- Led the technical side of MiCA authorization prep and DORA/GDPR compliance: ICT risk policies, restore tests, log retention, access control
+- Led pentest and CIS/ANSSI remediation; automated security scanning on every PR
+- Built a strategy backtesting simulator over historical market data: configurable indices, entry/exit rules, capital management, Sharpe, drawdown and trade-level analytics, plus an AI natural-language mode
 
 **Tech:** Laravel, API Platform, Python, Node.js, Vue, Inertia, React, Filament/Livewire, Claude/LLM, RAG, MCP, OpenClaw, n8n, MySQL, PostgreSQL, MongoDB, BigQuery, Redis, Laravel Forge, Laravel Cloud, Docker, CI/CD, Cloudflare (LB/WAF/Tunnels), Tailscale, gRPC, Nightwatch, Metabase, Aikido (SAST/SCA/secrets/container/IaC), ComplyAdvantage (KYC)
 
@@ -45,7 +46,7 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 - Created automated file delivery solution saving US$45K/month globally
 - Built Adobe Illustrator/InDesign extension for automated solutions and content injection
 - Implemented critical automated quality check systems at group level
-- Added vulnerability scanning to the Azure deployment path: infrastructure-as-code analysis and container-image checks before release
+- Added IaC and container-image vulnerability scanning to the Azure deployment path
 - Ran production releases through ServiceNow change management (CMDB, change board, rollback plans)
 
 **Tech:** Laravel, Node.js, Vue.js, Inertia.js, .NET Core, JS/Adobe ExtendScript, Azure SQL, MariaDB, Redis, Postgres, MongoDB, Terraform, Azure DevOps, GitHub Actions, Azure App Service, Container Apps, Docker, ServiceNow
@@ -59,7 +60,7 @@ Virtual Asset Service Provider (VASP) — crypto portfolio automation.
 ### Co-founder and Lead Developer — Sugarsplashes Ltd
 *September 2015 – May 2019 · Mauritius*
 
-- Built a GIS platform for ARS Réunion (regional health agency): island-wide tracking of mosquito-borne disease and vector-control operations, Leaflet mapping over spatial data. Year-long engagement renewed for a second year; still in production at geolav.re
+- Built a GIS platform for ARS Réunion (regional health agency): island-wide tracking of mosquito-borne disease and vector control on Leaflet maps. Renewed for a second year; still in production at geolav.re
 - Partnered with Barclays Incubator startup to develop CX field proof-of-concept
 - Client-facing role for pitches, proposals and estimates
 
